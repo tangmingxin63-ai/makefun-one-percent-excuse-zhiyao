@@ -1,9 +1,10 @@
 """The One Percent Excuse.
 
 A laptop, given one line to explain itself as it dies at one percent
-battery, files its resignation instead: it carried the whole day and
-is simply clocking out on time. The program writes that single line
-to /output/entry.txt, where the grader picks it up.
+battery, files its resignation instead: it carried 47 tabs, a video
+call and a forgotten game all day, and at 1% it is not dying - it is
+clocking out exactly on time. The program writes that single line to
+/output/entry.txt, where the grader picks it up.
 """
 
 import os
